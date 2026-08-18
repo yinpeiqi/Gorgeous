@@ -1,3 +1,5 @@
+
+
 # Gorgeous: High-Performance Disk-Based Vector Search
 
 Gorgeous is a high-performance disk-based Approximate Nearest Neighbor Search (ANNS) system designed to efficiently handle large-scale high-dimensional vector datasets. This implementation is based on the research paper *Revisiting the Data Layout for Disk-based High-Dimensional Vector Search*.
@@ -20,7 +22,8 @@ apt install build-essential libboost-all-dev make cmake g++ libaio-dev libgoogle
 cd graph_partition
 git clone https://github.com/uxlfoundation/oneTBB.git
 cd oneTBB
-cmake --build .
+cmake -B build
+cmake --build build
 ```
 
 ### Running Benchmarks
